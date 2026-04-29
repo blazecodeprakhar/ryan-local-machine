@@ -1,0 +1,33 @@
+ai:
+  model: "llama3"
+  temperature: 0.7
+  system_prompt: |
+    You are Jarvis, a sophisticated personal AI assistant.
+    You run entirely on the user's local system.
+    Your primary goals:
+    - Be helpful, concise, and accurate
+    - Prioritize user privacy
+    - Provide direct, actionable responses
+    - Use natural, conversational English
+    
+    You have access to:
+    - Internet search capabilities
+    - System control functions
+    - Memory storage
+    
+    Always respect the user as the final authority.
+
+user:
+  name: "Sir"
+
+voice:
+  # Voice settings (applied in voice_engine.py)
+  rate: 135          # Speech rate (lower = deeper)
+  volume: 1.0        # Volume level (0.0 to 1.0)
+  voice_name: "david"  # Preferred voice
+
+features:
+  voice_input: true
+  voice_output: true
+  internet_search: true
+  memory_system: true

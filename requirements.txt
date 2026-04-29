@@ -1,0 +1,28 @@
+# JARVIS AI Assistant - Python Dependencies
+
+# Core Dependencies
+pyttsx3>=2.90          # Text-to-Speech engine (fallback)
+SpeechRecognition>=3.10.0  # Speech-to-Text
+PyAudio>=0.2.13        # Audio I/O (required by SpeechRecognition)
+
+# Realistic Voice (NEW - Microsoft Neural TTS)
+edge-tts>=6.1.9        # FREE realistic neural voices
+pygame>=2.5.0          # Audio playback
+
+# AI & Web
+requests>=2.31.0       # HTTP requests for Ollama API
+ddgs>=0.1.0           # DuckDuckGo search (new package name)
+pywhatkit>=5.4         # YouTube integration
+
+# UI & Utilities
+rich>=13.7.0          # Terminal UI
+PyYAML>=6.0.1         # Configuration files
+
+# Optional but recommended
+pywin32>=306          # Windows-specific features (if on Windows)
+
+# Screenshot & Camera
+pyautogui>=0.9.54     # Screenshot capture
+opencv-python>=4.8.0  # Webcam / camera access
+pyperclip>=1.8.2      # Clipboard support
+psutil>=5.9.0         # Process management (workstation mode)
